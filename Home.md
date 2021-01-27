@@ -3,6 +3,7 @@
 
 
 The “Data and Information Access Systems” (DIAS) are the European Union’s Copernicus program element funding the deployment of five cloud-based platforms  providing  centralised  access  to  Copernicus  data  and  information,  as  well as to processing tools. Four DIAS instances (CREODIAS, MUNDI, ONDA and SOBLOO), managed under contract with the European Space Agency (ESA), became operational in 2018 and provide access, amongst others, to high resolution Sentinel-1 and Sentinel-2. The fifth is managed by EUMETSAT, and became operational in late 2019. 
+![DIAS](https://www.copernicus.eu/sites/default/files/DIAS_0.jpg)
 
 In support to Member States (MS) opting for “CAP checks by monitoring” (CAP-CbM) starting in 2019, DIAS accounts are provided to demonstrate the processing requirements for Sentinel-1 and -2 data. Each DIAS implements access to the full archive of Sentinel data [for Europe] and provides computing resources in a cloud environment, which are closely coupled with the data store. Thus, processing to the required level of analysis and further data extraction and analysis can be run on the DIAS cloud platforms. The obvious advantage of such a set-up is in:
 * the proximity of the processing to the massive data volumes (i.e. no need for downloads) 
